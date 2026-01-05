@@ -59,3 +59,4 @@ This project can be enhanced by adding:
 6. Else  
    - Display invalid amount message  
 7. Stop  
+<img width="1920" height="1080" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/14aff754-4426-4fbe-bbc7-fec0ca1878bb" />
